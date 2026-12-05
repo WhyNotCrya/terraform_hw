@@ -1,0 +1,5 @@
+token          = "terraform.tfvars.example"
+cloud_id       = "b1g8kn3s1721g"
+folder_id      = "b1gpu9shs73go"
+image_id       = "fd806c8slu9j1"
+ssh_public_key = "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINPu+nK8sa vi@ComputerVi" # содержимое id_ed25519.pub одной строкой
